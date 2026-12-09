@@ -5,7 +5,7 @@ h1{font-size:28px;margin-bottom:4px}h2{font-size:19px;margin-top:28px}
 nav a{margin-right:16px}footer{margin-top:40px;font-size:14px;color:#5a6270;border-top:1px solid #dde1e7;padding-top:12px}</style></head><body>
 <nav><a href="index.html">STARWARD</a><a href="privacy.html">Informativa sulla privacy</a><a href="termini.html">Termini di servizio</a></nav>
 <h1>Informativa sulla privacy</h1>
-<p>Ultimo aggiornamento: 7 dicembre 2026.</p>
+<p>Ultimo aggiornamento: 10 dicembre 2026.</p>
 <h2>Titolare e contatti</h2>
 <p>Titolare del trattamento: Rudy Muntasser, gestore di STARWARD. Contatti: <a href="mailto:starward.registrazioni@ik.me">starward.registrazioni@ik.me</a>.</p>
 <h2>Dati trattati</h2>
@@ -21,6 +21,15 @@ nav a{margin-right:16px}footer{margin-top:40px;font-size:14px;color:#5a6270;bord
 <li><strong>Google Apps Script e Drive</strong>: la plancia gira nell'account dell'utente e salva i propri file nel suo Drive.</li>
 </ul>
 <p>L'uso e il trasferimento a qualsiasi altra app delle informazioni ricevute dalle API di Google rispetteranno le <a href="https://developers.google.com/terms/api-services-user-data-policy">Norme relative ai dati utente dei servizi API di Google</a>, inclusi i requisiti di Uso limitato. I dati non vengono venduti, non vengono usati per pubblicità e non vengono usati per addestrare modelli di intelligenza artificiale.</p>
+<h2>Permessi richiesti a Google e motivo</h2>
+<ul>
+<li><code>script.projects</code> e <code>script.deployments</code> (solo durante l'installazione): creare nell'account dell'utente la sua pagina STARWARD e pubblicarla. STARWARD non apre né modifica altri progetti.</li>
+<li><code>script.external_request</code>: collegarsi ai servizi di Google e al servizio di rinnovo di STARWARD.</li>
+<li><code>userinfo.email</code>: riconoscere l'account dell'utente.</li>
+<li><code>gmail.drafts.create</code>: creare le bozze approvate dall'utente. Nessun altro permesso Gmail.</li>
+</ul>
+<h2>English summary</h2>
+<p>STARWARD is a personal job-application board. During setup it creates one web page (an Apps Script project) in the user's own Google account and publishes it. When the user approves an application, STARWARD creates one Gmail draft with the cover letter and CV. It cannot read, send, modify or delete messages. The access token for Gmail is stored in the user's own Apps Script project; the STARWARD renewal service exchanges it for a one-hour token and does not store it. STARWARD's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>Base giuridica e conservazione</h2>
 <p>I dati sono trattati per fornire il servizio richiesto dall'utente. Le decisioni sono conservate finché il servizio è attivo per l'utente e vengono cancellate su richiesta.</p>
 <h2>Diritti dell'utente</h2>
